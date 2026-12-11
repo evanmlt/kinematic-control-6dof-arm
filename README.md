@@ -2,7 +2,7 @@
 
 [English](#english) | [Français](#français)
 
-![Robot in CoppeliaSim](docs/images/coppeliasim_robot.png)
+<img src="docs/images/coppeliasim_robot.png" alt="Robot in CoppeliaSim" width="320">
 
 ## English
 
